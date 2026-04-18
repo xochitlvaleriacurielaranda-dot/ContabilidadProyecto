@@ -1,8 +1,8 @@
 public class Ticket {
-    private String fecha;
-    private String concepto;
-    private double monto;
-    private String tipo; // Venta o Gasto
+    private final String fecha;
+    private final String concepto;
+    private final double monto;
+    private final String tipo; // Venta o Gasto
 //CurielArandaXochitlValeria
     public Ticket(String fecha, String concepto, double monto, String tipo) {
         this.fecha = fecha;

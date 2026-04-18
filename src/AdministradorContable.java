@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 //Uriel Perez Marquez
 public class AdministradorContable {
-    private ArrayList<Ticket> tickets;
+    private final ArrayList<Ticket> tickets;
 //Curiel Aranda Xochitl Valeria
     public AdministradorContable() {
         tickets = new ArrayList<>();
