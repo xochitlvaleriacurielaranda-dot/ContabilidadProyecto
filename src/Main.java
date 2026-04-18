@@ -4,7 +4,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
                 AdministradorContable admin = new AdministradorContable();
                 int opcion;
-
+                System.out.println("\n BIENVENID@ AL PROGRAMA DEL MEJOR EQUIPO JAMAS VISTO EN LA HISTORIA:"+"\n"+"    #  Uriel Perez Marquez "+"\n"+"    #25011617 Curiel Aranda Xochitl Valeria");
                 do {
                     System.out.println("\n--- MENÚ CONTABLE ---");
                     System.out.println("1. Registrar ticket");
@@ -14,7 +14,7 @@ public class Main {
                     System.out.print("Opción: ");
                     opcion = sc.nextInt();
                     sc.nextLine();
-
+//uso exclusivamente educativo
                     switch (opcion) {
                         case 1:
                             System.out.print("Fecha: ");
@@ -30,7 +30,7 @@ public class Main {
                             System.out.print("Tipo (Venta/Gasto): ");
                             String tipo = sc.nextLine();
 
-                            admin.agregarTicket(new Tickets(fecha, concepto, monto, tipo));
+                            admin.agregarTicket(new Ticket(fecha,concepto, monto, tipo));
                             System.out.println("✅ Ticket registrado");
                             break;
 
