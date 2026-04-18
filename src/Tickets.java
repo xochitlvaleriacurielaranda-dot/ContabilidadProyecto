@@ -1,26 +1,21 @@
 public class Tickets {
-        private String fecha;
-        private String concepto;
-        private double monto;
-        private String tipo; // Venta o Gasto
+    private String fecha;
+    private int folio;
+    private String proveedor;
+    private float monto;
 
-        public Tickets(String fecha, String concepto, double monto, String tipo) {
-            this.fecha = fecha;
-            this.concepto = concepto;
-            this.monto = monto;
-            this.tipo = tipo;
-        }
-
-        public double getMonto() {
-            return monto;
-        }
-
-        public String getTipo() {
-            return tipo;
-        }
-
-        public String toString() {
-            return fecha + " | " + concepto + " | $" + monto + " | " + tipo;
-        }
+    public Tickets(String fecha,int folio, String proveedor, float monto){
+        this.fecha=fecha;
+        this.folio=folio;
+        this.proveedor=proveedor;
+        this.monto=monto;
     }
-
+    public String ToString()
+    {
+       return  "Ticket{" +
+               "Fecha= '" + fecha +'\''+
+               ", Folio= '" + folio +'\''+
+               ", Monto= '" + monto +'\''+
+               ", Proveedor= '" + proveedor;
+    }
+}
